@@ -1,5 +1,10 @@
+import Navbar from "../components/Navbar";
+
 export default function Pagina1() {
   return (
-    <h1>Página 1</h1>
+    <>
+         <Navbar/>
+        <h1>Página 1</h1>
+    </>
   )
 }
